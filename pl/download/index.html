@@ -8,7 +8,7 @@
       name="description"
       content="Universal AAC na tablet z Androidem i na Windows 10 lub nowszy. Sklepy i plik instalacyjny pojawią się z wydaniem."
     />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/styles.css?v=3" />
     <link rel="canonical" href="https://universalaac.org/pl/download" />
     <link rel="alternate" hreflang="pl" href="https://universalaac.org/pl/download" />
     <link rel="alternate" hreflang="en" href="https://universalaac.org/en/download" />
@@ -32,26 +32,37 @@
         </nav>
       </div>
     </header>
-    <main class="wrap">
-      <h1>Pobieranie</h1>
-      <p class="lead">
-        Aplikacja jest na etapie pilotażu. Nie ma jej jeszcze w Google Play ani
-        w Microsoft Store. Plik instalacyjny Windows też jeszcze nie jest
-        opublikowany. Linki pojawią się tutaj w dniu wydania.
-      </p>
-      <section class="panel" id="android">
-        <h2>Android</h2>
-        <p>
-          Zalecany jest tablet z Androidem. Telefon też może zainstalować
-          aplikację. Układ jest zrobiony pod tablet.
-        </p>
+    <main>
+      <section class="page-intro">
+        <div class="wrap">
+          <p class="status">Pilot</p>
+          <h1>Pobieranie</h1>
+          <p class="lead">
+            Aplikacji nie ma jeszcze w Google Play ani w Microsoft Store.
+            Plik instalacyjny Windows też nie jest opublikowany. Linki
+            pojawią się tutaj w dniu wydania.
+          </p>
+        </div>
       </section>
-      <section class="panel" id="windows">
-        <h2>Windows</h2>
-        <p>
-          Windows 10 lub nowszy. Szkoły, które blokują sklep, dostaną ten sam
-          plik instalacyjny, który idzie do Microsoft Store.
-        </p>
+      <section class="wrap platforms">
+        <article class="platform" id="android">
+          <p class="status">Android</p>
+          <h2>Tablet</h2>
+          <p>
+            Zalecany jest tablet z Androidem. Telefon też może zainstalować
+            aplikację. Układ jest zrobiony pod tablet.
+          </p>
+          <p class="soon">Sklep w dniu wydania</p>
+        </article>
+        <article class="platform" id="windows">
+          <p class="status">Windows</p>
+          <h2>Windows 10 lub nowszy</h2>
+          <p>
+            Szkoły, które blokują sklep, dostaną ten sam plik instalacyjny,
+            który idzie do Microsoft Store.
+          </p>
+          <p class="soon">Plik w dniu wydania</p>
+        </article>
       </section>
     </main>
     <footer class="site-footer">

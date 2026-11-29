@@ -173,7 +173,65 @@ h1 {
 }
 
 main.wrap {
-  padding: 3.5rem 0 4.5rem;
+  padding: 3.25rem 0 4.5rem;
+}
+
+.page-intro {
+  padding: 3.25rem 0 1.5rem;
+  background:
+    radial-gradient(ellipse at 100% 0%, #e7eefc 0%, transparent 50%),
+    #fff;
+}
+
+.page-intro h1 {
+  max-width: 16ch;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  margin: 0 0 1rem;
+  padding: 0.15rem 0.75rem;
+  border-radius: 999px;
+  background: #e7eefc;
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.platforms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.platform {
+  min-height: 16rem;
+  padding: 1.6rem 1.5rem;
+  border-radius: 1.25rem;
+  background: var(--paper);
+}
+
+.platform h2 {
+  margin-top: 0.8rem;
+}
+
+.soon {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 1.25rem;
+  padding: 0 1.1rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1.5px #c5d0e0;
 }
 
 .band {
@@ -347,7 +405,8 @@ button {
 
 @media (max-width: 800px) {
   .grid,
-  .grid.two {
+  .grid.two,
+  .platforms {
     grid-template-columns: 1fr;
   }
 
