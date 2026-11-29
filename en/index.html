@@ -14,14 +14,25 @@
     <link rel="alternate" hreflang="en" href="https://universalaac.org/en" />
   </head>
   <body>
-    <header>
-      <p class="name">Universal AAC</p>
-      <nav>
-        <a href="/pl" lang="pl">Polski</a>
-        <a href="/en" aria-current="page" lang="en">English</a>
-      </nav>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/en">Universal AAC</a>
+        <nav class="pages" aria-label="Pages">
+          <a href="/en" aria-current="page">Home</a>
+          <a href="/en/download">Download</a>
+          <a href="/en/setup">Setup</a>
+          <a href="/en/therapists">Therapists</a>
+          <a href="/en/families">Families</a>
+          <a href="/en/about">About</a>
+          <a href="/en/support">Support</a>
+        </nav>
+        <nav class="languages" aria-label="Language">
+          <a href="/pl" lang="pl">Polski</a>
+          <a href="/en" lang="en" aria-current="page">English</a>
+        </nav>
+      </div>
     </header>
-    <main>
+    <main class="wrap">
       <h1>Universal AAC</h1>
       <p class="promise">
         Universal AAC is a free communication app. Tap symbols, build a
@@ -30,14 +41,24 @@
         caregiver who sets the boards up.
       </p>
       <p class="actions">
-        <a class="button" href="/en/download">Android</a>
-        <a class="button" href="/en/download">Windows</a>
+        <a class="button" href="/en/download#android">Android</a>
+        <a class="button quiet" href="/en/download#windows">Windows</a>
       </p>
-      <p class="more">
-        <a href="/en/therapists">For therapists</a>
-        <a href="/en/families">For families</a>
+      <p class="actions">
+        <a class="button quiet" href="/en/therapists">For therapists</a>
+        <a class="button quiet" href="/en/families">For families</a>
       </p>
-      <p><a href="mailto:support@universalaac.org">support@universalaac.org</a></p>
     </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Universal AAC</p>
+        <a href="mailto:support@universalaac.org">support@universalaac.org</a>
+        <a href="/en/privacy">Privacy</a>
+        <nav class="languages" aria-label="Language">
+          <a href="/pl" lang="pl">Polski</a>
+          <a href="/en" lang="en" aria-current="page">English</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
