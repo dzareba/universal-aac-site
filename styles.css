@@ -175,6 +175,19 @@ h1 {
   background: #fff;
 }
 
+.shot {
+  max-width: 44rem;
+  margin: 2rem 0 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
 main.wrap {
   padding: 3.25rem 0 4.5rem;
 }
