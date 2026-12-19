@@ -69,14 +69,9 @@ input:focus-visible,
 }
 
 .mark {
-  display: grid;
-  width: 2rem;
-  height: 2rem;
-  place-items: center;
-  border-radius: 0.55rem;
-  background: var(--blue);
-  color: #fff;
-  font-size: 1rem;
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
 }
 
 .pages,
